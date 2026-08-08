@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 97%;
+    --foreground: 226 40% 30%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 226 40% 30%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 226 40% 30%;
+
+    --primary: 226 40% 30%;
+    --primary-foreground: 40 33% 97%;
+
+    --secondary: 174 33% 51%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 40 5% 93%;
+    --muted-foreground: 226 20% 50%;
+
+    --accent: 36 78% 55%;
+    --accent-foreground: 226 40% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 40 5% 90%;
+    --input: 40 5% 90%;
+    --ring: 174 33% 51%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Custom brand tokens */
+    --navy: 226 40% 30%;
+    --teal: 174 33% 51%;
+    --amber: 36 78% 55%;
+    --warm-white: 40 33% 97%;
+    --light-gray: 40 5% 93%;
+    --teal-light: 174 33% 95%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading text-primary;
+  }
+
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Subtle linen texture overlay */
+.linen-texture {
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.015'/%3E%3C/svg%3E");
+}

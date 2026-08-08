@@ -1,0 +1,92 @@
+import { useState } from "react";
+import { Menu, X } from "lucide-react";
+import logo from "@/assets/laundry-lounge-logo.png";
+
+const navLinks = [
+  { label: "Home", href: "#" },
+  { label: "Services", href: "#services" },
+  { label: "Amenities", href: "#amenities" },
+  { label: "Rewards", href: "#rewards" },
+  { label: "FAQ", href: "#faq" },
+  { label: "How It Works", href: "#how-it-works" },
+  { label: "About", href: "#about" },
+  { label: "Contact", href: "#contact" },
+];
+
+const Navbar = () => {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <nav className="sticky top-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
+      <div className="container mx-auto flex items-center justify-between py-4 px-4 lg:px-8">
+        {/* Logo */}
+        <a href="#" className="flex items-center" aria-label="The Laundry Lounge — Home">
+          <img
+            src={logo}
+            alt="The Laundry Lounge logo"
+            className="h-12 md:h-14 w-auto"
+            width={280}
+            height={112}
+          />
+        </a>
+
+        {/* Desktop nav */}
+        <div className="hidden lg:flex items-center gap-8">
+          {navLinks.map((link) => (
+            <a
+              key={link.label}
+              href={link.href}
+              className="text-sm font-medium text-foreground/70 hover:text-teal transition-colors"
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
+
+        {/* CTA */}
+        <a
+          href="#contact"
+          className="hidden lg:inline-flex items-center px-6 py-2.5 rounded-full bg-teal text-secondary-foreground font-medium text-sm hover:opacity-90 transition-opacity"
+        >
+          Start Your Visit
+        </a>
+
+        {/* Mobile hamburger */}
+        <button
+          onClick={() => setOpen(!open)}
+          className="lg:hidden p-2 text-primary"
+          aria-label="Toggle menu"
+        >
+          {open ? <X size={24} /> : <Menu size={24} />}
+        </button>
+      </div>
+
+      {/* Mobile drawer */}
+      {open && (
+        <div className="lg:hidden bg-background border-t border-border animate-fade-in-up">
+          <div className="container mx-auto px-4 py-6 flex flex-col gap-4">
+            {navLinks.map((link) => (
+              <a
+                key={link.label}
+                href={link.href}
+                onClick={() => setOpen(false)}
+                className="text-base font-medium text-foreground/80 hover:text-teal py-2"
+              >
+                {link.label}
+              </a>
+            ))}
+            <a
+              href="#contact"
+              onClick={() => setOpen(false)}
+              className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-teal text-secondary-foreground font-medium mt-2"
+            >
+              Start Your Visit
+            </a>
+          </div>
+        </div>
+      )}
+    </nav>
+  );
+};
+
+export default Navbar;
