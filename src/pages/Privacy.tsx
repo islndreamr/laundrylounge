@@ -36,7 +36,7 @@ const Privacy = () => {
         </div>
       </header>
 
-      <main id="main-content" className="container mx-auto px-4 lg:px-8 py-12 md:py-16">
+      <main id="main-content" tabIndex={-1} className="container mx-auto px-4 lg:px-8 py-12 md:py-16 outline-none">
         <article className="max-w-3xl mx-auto">
           <p className="text-xs font-bold tracking-widest uppercase text-teal">The Laundry Lounge</p>
           <h1 className="mt-3 text-3xl md:text-4xl font-heading font-bold text-primary">Privacy Policy</h1>

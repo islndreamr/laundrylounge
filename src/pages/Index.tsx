@@ -19,7 +19,7 @@ const Index = () => (
       Skip to main content
     </a>
     <Navbar />
-    <main id="main-content">
+    <main id="main-content" tabIndex={-1} className="outline-none">
       <HeroSection />
       <WhyLounge />
       <MachinesTech />
