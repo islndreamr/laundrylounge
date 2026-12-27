@@ -29,7 +29,7 @@ const Footer = () => (
         </div>
 
         {/* Nav links */}
-        <div className="flex flex-wrap gap-x-6 gap-y-2 md:justify-center">
+        <div className="flex flex-wrap gap-x-5 gap-y-2 md:flex-nowrap md:justify-center">
           {footerLinks.map((link) => (
             <a
               key={link.label}

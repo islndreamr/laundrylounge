@@ -23,7 +23,7 @@ const ServicesMenu = () => (
             key={s.title}
             className="relative bg-card rounded-2xl overflow-hidden shadow-warm hover:shadow-warm-lg transition-shadow border-t-4 border-teal"
           >
-            <div className={`p-6 ${s.comingSoon ? "pointer-events-none select-none" : ""}`}>
+            <div className={`p-6 ${s.comingSoon ? "pb-16 pointer-events-none select-none" : ""}`}>
               <div className="w-12 h-12 rounded-xl bg-teal/10 flex items-center justify-center mb-4">
                 <s.icon className="w-6 h-6 text-teal" strokeWidth={1.5} />
               </div>
@@ -37,7 +37,7 @@ const ServicesMenu = () => (
               )}
             </div>
             {s.comingSoon && (
-              <div className="absolute inset-0 flex items-center justify-center">
+              <div className="absolute inset-x-0 bottom-5 flex items-center justify-center">
                 <span className="px-5 py-2 rounded-full bg-primary text-primary-foreground text-sm font-bold tracking-wide shadow-warm-lg uppercase">
                   Coming Soon
                 </span>
