@@ -32,7 +32,7 @@ const Privacy = () => {
           <h1 className="mt-3 text-3xl md:text-4xl font-heading font-bold text-primary">Privacy Policy</h1>
           <p className="mt-4 text-muted-foreground leading-relaxed">
             This policy explains how The Laundry Lounge handles the email address you share on
-            laundryloungemeridian.com. We collect email only. We do not send SMS or text messages.
+            laundryloungemeridian.com. The waitlist collects email only, and we never text you from it.
           </p>
 
           <section className="mt-10">

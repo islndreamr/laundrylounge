@@ -13,8 +13,8 @@ describe("Privacy", () => {
 
     expect(screen.getByRole("heading", { name: "Privacy Policy" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Back to home/ })).toHaveAttribute("href", "/");
-    expect(screen.getByText(/We collect email only/)).toBeInTheDocument();
-    expect(screen.getByText(/do not send SMS or text messages/)).toBeInTheDocument();
+    expect(screen.getByText(/The waitlist collects email only, and we never text you from it/)).toBeInTheDocument();
+    expect(screen.getByText(/We do not use your email for SMS or text messages/)).toBeInTheDocument();
     expect(screen.getByText(/2263 E Fairview Ave/)).toBeInTheDocument();
     expect(screen.getByText(/\[CONTACT EMAIL — CONFIRM BEFORE PUBLISH\]/)).toBeInTheDocument();
   });
