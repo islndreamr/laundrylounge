@@ -11,7 +11,7 @@ const Privacy = () => {
     <div className="min-h-screen bg-background text-foreground">
       <header className="border-b border-border">
         <div className="container mx-auto px-4 lg:px-8 py-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-          <Link to="/" className="inline-flex items-center" aria-label="The Laundry Lounge — Home">
+          <Link to="/" className="inline-flex items-center" aria-label="The Laundry Lounge Home">
             <img
               src={logo}
               alt="The Laundry Lounge logo"
@@ -79,7 +79,9 @@ const Privacy = () => {
               <br />
               Meridian, ID 83642
               <br />
-              [CONTACT EMAIL — CONFIRM BEFORE PUBLISH]
+              <a href="mailto:megan@mywealthmedia.com" className="text-teal hover:underline">
+                megan@mywealthmedia.com
+              </a>
             </p>
           </section>
         </article>
