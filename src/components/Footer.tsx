@@ -3,7 +3,7 @@ import logo from "@/assets/laundry-lounge-logo.png";
 
 const Footer = () => (
   <footer className="relative bg-primary text-primary-foreground overflow-hidden">
-    <div className="relative container mx-auto px-4 lg:px-8 py-12">
+    <div className="relative container mx-auto px-4 lg:px-8 py-12 pb-24 lg:pb-12">
       <div className="grid md:grid-cols-3 gap-8 items-start">
         {/* Brand */}
         <div>
@@ -24,7 +24,7 @@ const Footer = () => (
           {["Services", "Rewards", "About", "Contact", "Privacy"].map((link) => (
             <a
               key={link}
-              href={`#${link.toLowerCase()}`}
+              href={link === "Privacy" ? "/privacy" : `#${link.toLowerCase()}`}
               className="text-sm text-primary-foreground/60 hover:text-primary-foreground transition-colors"
             >
               {link}
@@ -43,12 +43,11 @@ const Footer = () => (
             </a>
           </div>
           <p className="text-sm text-primary-foreground/60">Meridian, Idaho</p>
-          <p className="text-sm text-primary-foreground/60">Opening 2025</p>
         </div>
       </div>
 
       <div className="mt-10 pt-6 border-t border-primary-foreground/10 text-center text-xs text-primary-foreground/40">
-        © 2025 The Laundry Lounge | Meridian, Idaho
+        © 2026 The Laundry Lounge | Meridian, Idaho
       </div>
     </div>
   </footer>

@@ -1,12 +1,35 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
+import { submitWaitlistEmail } from "@/lib/waitlist";
 
 const EmailCapture = () => {
   const [email, setEmail] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState("");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (email) setSubmitted(true);
+    if (submitting) return;
+
+    const trimmedEmail = email.trim();
+    if (!trimmedEmail) return;
+
+    setSubmitting(true);
+    setError("");
+
+    try {
+      const ok = await submitWaitlistEmail(trimmedEmail);
+      if (ok) {
+        setSubmitted(true);
+      } else {
+        setError("Sorry, that didn't go through. Please try again.");
+      }
+    } catch {
+      setError("Sorry, that didn't go through. Please try again.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -31,16 +54,33 @@ const EmailCapture = () => {
               placeholder="your@email.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="flex-1 px-5 py-3 rounded-full bg-secondary-foreground/10 text-secondary-foreground placeholder:text-secondary-foreground/50 border-none outline-none focus:ring-2 focus:ring-secondary-foreground/30"
+              disabled={submitting}
+              autoComplete="email"
+              className="flex-1 px-5 py-3 rounded-full bg-secondary-foreground/10 text-secondary-foreground placeholder:text-secondary-foreground/50 border-none outline-none focus:ring-2 focus:ring-secondary-foreground/30 disabled:opacity-70"
             />
             <button
               type="submit"
-              className="px-8 py-3 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity"
+              disabled={submitting}
+              className="px-8 py-3 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity disabled:opacity-70 disabled:cursor-not-allowed"
             >
-              Get Early Access
+              {submitting ? "Sending..." : "Get Early Access"}
             </button>
           </form>
         )}
+
+        {error && !submitted && (
+          <p className="mt-3 text-sm text-secondary-foreground" role="alert">
+            {error}
+          </p>
+        )}
+
+        <p className="mt-4 text-xs text-secondary-foreground/60 max-w-md mx-auto">
+          We'll only use your email for Laundry Lounge updates. See our{" "}
+          <Link to="/privacy" className="underline hover:text-secondary-foreground">
+            Privacy Policy
+          </Link>
+          .
+        </p>
 
         <p className="mt-4 text-xs text-secondary-foreground/60">
           No spam. Just real updates from your new favorite spot in Meridian.
