@@ -15,8 +15,11 @@ import MobileBottomBar from "@/components/MobileBottomBar";
 
 const Index = () => (
   <div className="min-h-screen">
+    <a href="#main-content" className="skip-link">
+      Skip to main content
+    </a>
     <Navbar />
-    <main>
+    <main id="main-content">
       <HeroSection />
       <WhyLounge />
       <MachinesTech />

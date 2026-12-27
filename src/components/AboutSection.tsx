@@ -20,7 +20,7 @@ const AboutSection = () => (
             Built for Meridian. Built for Real Life.
           </h2>
           <p className="mt-6 text-muted-foreground leading-relaxed">
-            Meridian is one of the fastest-growing cities in America — and it deserves better than the laundromat options it's had. The Laundry Lounge was designed from the ground up to fit how modern families, remote workers, and busy professionals actually live. Premium machines. Designed space. Real coffee. Zero coins.
+            Meridian is one of the fastest-growing cities in America, and it deserves better than the laundromat options it's had. The Laundry Lounge was designed from the ground up to fit how modern families, remote workers, and busy professionals actually live. Premium machines. Designed space. Real coffee. Zero coins.
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed">
             We're not just a laundromat. We're the neighborhood spot you didn't know you needed.

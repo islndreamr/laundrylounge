@@ -20,7 +20,7 @@ const Navbar = () => {
     <nav className="sticky top-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
       <div className="container mx-auto flex items-center justify-between py-4 px-4 lg:px-8">
         {/* Logo */}
-        <a href="#" className="flex items-center" aria-label="The Laundry Lounge — Home">
+        <a href="#" className="flex items-center focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary" aria-label="The Laundry Lounge Home">
           <img
             src={logo}
             alt="The Laundry Lounge logo"
@@ -36,7 +36,7 @@ const Navbar = () => {
             <a
               key={link.label}
               href={link.href}
-              className="text-sm font-medium text-foreground/70 hover:text-teal transition-colors"
+              className="text-sm font-medium text-foreground/85 hover:text-teal transition-colors focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
               {link.label}
             </a>
@@ -46,7 +46,7 @@ const Navbar = () => {
         {/* CTA */}
         <a
           href="#contact"
-          className="hidden lg:inline-flex items-center px-6 py-2.5 rounded-full bg-teal text-secondary-foreground font-medium text-sm hover:opacity-90 transition-opacity"
+          className="hidden lg:inline-flex items-center px-6 py-2.5 rounded-full bg-teal text-secondary-foreground font-medium text-sm hover:opacity-90 transition-opacity focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           Start Your Visit
         </a>
@@ -54,7 +54,7 @@ const Navbar = () => {
         {/* Mobile hamburger */}
         <button
           onClick={() => setOpen(!open)}
-          className="lg:hidden p-2 text-primary"
+          className="lg:hidden p-2 text-primary focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
           aria-label="Toggle menu"
         >
           {open ? <X size={24} /> : <Menu size={24} />}
@@ -70,7 +70,7 @@ const Navbar = () => {
                 key={link.label}
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="text-base font-medium text-foreground/80 hover:text-teal py-2"
+                className="text-base font-medium text-foreground/90 hover:text-teal py-2 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
               >
                 {link.label}
               </a>
@@ -78,7 +78,7 @@ const Navbar = () => {
             <a
               href="#contact"
               onClick={() => setOpen(false)}
-              className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-teal text-secondary-foreground font-medium mt-2"
+              className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-teal text-secondary-foreground font-medium mt-2 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
               Start Your Visit
             </a>
