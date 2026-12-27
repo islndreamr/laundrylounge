@@ -27,7 +27,7 @@ const AboutSection = () => (
           </p>
           <div className="mt-8 flex items-center gap-2 text-sm text-muted-foreground">
             <MapPin className="w-4 h-4 text-teal" />
-            <span>Meridian, Idaho | Opening 2025</span>
+            <span>Meridian, Idaho</span>
           </div>
         </div>
       </div>

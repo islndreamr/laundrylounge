@@ -1,0 +1,21 @@
+import { render, screen } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
+import { describe, expect, it } from "vitest";
+import Privacy from "./Privacy";
+
+describe("Privacy", () => {
+  it("renders the email-only policy and contact placeholder", () => {
+    render(
+      <MemoryRouter>
+        <Privacy />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByRole("heading", { name: "Privacy Policy" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Back to home/ })).toHaveAttribute("href", "/");
+    expect(screen.getByText(/We collect email only/)).toBeInTheDocument();
+    expect(screen.getByText(/do not send SMS or text messages/)).toBeInTheDocument();
+    expect(screen.getByText(/2263 E Fairview Ave/)).toBeInTheDocument();
+    expect(screen.getByText(/\[CONTACT EMAIL — CONFIRM BEFORE PUBLISH\]/)).toBeInTheDocument();
+  });
+});
