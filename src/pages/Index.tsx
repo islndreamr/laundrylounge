@@ -7,6 +7,7 @@ import LoungeExperience from "@/components/LoungeExperience";
 import EcoCommitment from "@/components/EcoCommitment";
 import LoungeRewards from "@/components/LoungeRewards";
 import HowItWorks from "@/components/HowItWorks";
+import FollowTheBuildSection from "@/components/FollowTheBuildSection";
 import AboutSection from "@/components/AboutSection";
 import FAQSection from "@/components/FAQSection";
 import EmailCapture from "@/components/EmailCapture";
@@ -29,6 +30,7 @@ const Index = () => (
       <LoungeRewards />
       <FAQSection />
       <HowItWorks />
+      <FollowTheBuildSection />
       <AboutSection />
       <EmailCapture />
     </main>

@@ -5,7 +5,7 @@ import amenityKids from "@/assets/amenity-kids.jpg";
 const items = [
   {
     image: amenityWifi,
-    alt: "Person working on laptop in the laundry lounge with Wi-Fi",
+    alt: "Smiling woman in a sweater working on a laptop with coffee in the lounge",
     title: "Your Office Away From Home",
     desc: "Free high-speed Wi-Fi, USB + USB-C charging at every seat, and a quiet zone designed for focus. Bring your laptop. Stay a while.",
     reverse: false,

@@ -29,12 +29,12 @@ const Footer = () => (
         </div>
 
         {/* Nav links */}
-        <div className="flex flex-wrap gap-x-5 gap-y-2 md:flex-nowrap md:justify-center">
+        <div className="flex flex-wrap gap-x-5 gap-y-0 md:flex-nowrap md:justify-center">
           {footerLinks.map((link) => (
             <a
               key={link.label}
               href={link.href}
-              className="text-sm text-primary-foreground/85 hover:text-primary-foreground transition-colors focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary-foreground"
+              className="inline-flex min-h-11 min-w-11 items-center justify-center text-sm text-primary-foreground/85 hover:text-primary-foreground transition-colors focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary-foreground"
             >
               {link.label}
             </a>
@@ -43,13 +43,13 @@ const Footer = () => (
 
         {/* Social + info */}
         <div className="md:text-right">
-          <div className="flex gap-4 md:justify-end mb-3">
+          <div className="flex md:justify-end mb-3 -ml-3 md:ml-0 md:-mr-3">
             <a
               href="https://www.instagram.com/laundryloungemeridian/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="The Laundry Lounge on Instagram"
-              className="text-primary-foreground/85 hover:text-primary-foreground focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary-foreground"
+              className="inline-flex h-11 w-11 items-center justify-center text-primary-foreground/85 hover:text-primary-foreground focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary-foreground"
             >
               <Instagram size={20} />
             </a>
@@ -58,7 +58,7 @@ const Footer = () => (
               target="_blank"
               rel="noopener noreferrer"
               aria-label="The Laundry Lounge on Facebook"
-              className="text-primary-foreground/85 hover:text-primary-foreground focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary-foreground"
+              className="inline-flex h-11 w-11 items-center justify-center text-primary-foreground/85 hover:text-primary-foreground focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary-foreground"
             >
               <Facebook size={20} />
             </a>
