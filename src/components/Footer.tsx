@@ -2,10 +2,11 @@ import { Instagram, Facebook } from "lucide-react";
 import logo from "@/assets/laundry-lounge-logo.png";
 
 const footerLinks = [
-  { label: "Services", href: "#services" },
-  { label: "Rewards", href: "#rewards" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
+  { label: "Services", href: "/#services" },
+  { label: "Rewards", href: "/#rewards" },
+  { label: "About", href: "/#about" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Contact", href: "/#contact" },
   { label: "Privacy", href: "/privacy" },
   { label: "Terms", href: "/terms" },
 ];

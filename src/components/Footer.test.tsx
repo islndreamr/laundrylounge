@@ -8,6 +8,7 @@ describe("Footer", () => {
 
     expect(screen.getByRole("link", { name: "Privacy" })).toHaveAttribute("href", "/privacy");
     expect(screen.getByRole("link", { name: "Terms" })).toHaveAttribute("href", "/terms");
+    expect(screen.getByRole("link", { name: "Gallery" })).toHaveAttribute("href", "/gallery");
 
     const instagram = screen.getByRole("link", { name: "The Laundry Lounge on Instagram" });
     expect(instagram).toHaveAttribute("href", "https://www.instagram.com/laundryloungemeridian/");

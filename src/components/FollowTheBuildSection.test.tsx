@@ -20,5 +20,10 @@ describe("FollowTheBuildSection", () => {
     expect(instagram).toHaveAttribute("href", "https://www.instagram.com/laundryloungemeridian/");
     expect(instagram).toHaveAttribute("target", "_blank");
     expect(instagram).toHaveAttribute("rel", "noopener noreferrer");
+
+    expect(screen.getByRole("link", { name: "See all build photos" })).toHaveAttribute(
+      "href",
+      "/gallery",
+    );
   });
 });
