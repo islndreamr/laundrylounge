@@ -31,7 +31,7 @@ const ServicesMenu = () => (
               <p className="text-muted-foreground text-sm mt-2 leading-relaxed">{s.desc}</p>
               <p className="text-xs font-medium text-amber mt-3">{s.price}</p>
               {!s.comingSoon && (
-                <a href="#contact" className="inline-flex items-center text-teal text-sm font-medium mt-4 hover:underline focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <a href="#contact" className="inline-flex min-h-11 items-center text-teal text-sm font-medium mt-2 hover:underline focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary">
                   Learn More →
                 </a>
               )}
