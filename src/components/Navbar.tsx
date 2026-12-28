@@ -48,7 +48,7 @@ const Navbar = () => {
           href="#contact"
           className="hidden lg:inline-flex min-h-11 items-center px-6 py-2.5 rounded-full bg-teal text-secondary-foreground font-medium text-sm hover:opacity-90 transition-opacity focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
-          Start Your Visit
+          Join the Waitlist
         </a>
 
         {/* Mobile hamburger */}
@@ -80,7 +80,7 @@ const Navbar = () => {
               onClick={() => setOpen(false)}
               className="inline-flex min-h-11 items-center justify-center px-6 py-3 rounded-full bg-teal text-secondary-foreground font-medium mt-2 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
-              Start Your Visit
+              Join the Waitlist
             </a>
           </div>
         </div>

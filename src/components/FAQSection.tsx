@@ -7,7 +7,7 @@ import {
 
 const faqs = [
   { q: "Do I need coins or cash?", a: "Nope. We're 100% touchless pay. Tap your card, phone, or watch. Apple Pay, Google Pay, Visa, Mastercard: all accepted. No coins, no cash, no change machine." },
-  { q: "Can I check if machines are available before I come in?", a: "Yes! Our app and website show real-time machine availability. Check before you leave home so you never walk in to a full house." },
+  { q: "Will I be able to check if machines are open before I come in?", a: "That's the plan. We're still building, so there's no live machine checker yet. Join the waitlist and we'll tell you when the doors open." },
   { q: "How does Wash & Fold drop-off work?", a: "Bring your laundry in, hand it off at the counter, and we'll wash, dry, and fold it for you. Most orders are ready same day or next morning. We'll text you when it's done." },
   
   { q: "What detergent do you use?", a: "We use plant-based, hypoallergenic detergent pods, included free with every wash. They're tough on stains, gentle on skin, and come in paper packaging." },

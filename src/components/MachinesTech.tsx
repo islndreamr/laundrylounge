@@ -2,8 +2,8 @@ import { Trophy, Smartphone, Bell, CreditCard, Leaf, BarChart3 } from "lucide-re
 
 const features = [
   { icon: Trophy, title: "Speed Queen Washers & Dryers", desc: "The gold standard in commercial laundry equipment. Built to last, built to perform." },
-  { icon: Smartphone, title: "Machine Availability App", desc: "Check open machines before you leave home." },
-  { icon: Bell, title: "Cycle Notifications", desc: "We'll text you when your load is done." },
+  { icon: Smartphone, title: "Machine Availability App", desc: "Planned for opening: check open machines before you leave home." },
+  { icon: Bell, title: "Cycle Notifications", desc: "Planned for opening: a text when your load is done." },
   { icon: CreditCard, title: "100% Touchless Pay", desc: "Tap your card, phone, or watch. No coins, ever." },
   { icon: Leaf, title: "Eco-Friendly Default", desc: "ENERGY STAR machines + plant-based detergents included." },
   { icon: BarChart3, title: "IoT-Connected", desc: "Real-time machine monitoring so we maintain quality constantly." },

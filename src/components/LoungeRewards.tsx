@@ -1,9 +1,9 @@
 import { Award, RefreshCw, Users } from "lucide-react";
 
 const rewards = [
-  { icon: Award, title: "Points Per Dollar", desc: "Earn on every service, every time" },
-  { icon: RefreshCw, title: "The Lounge Pass", desc: "Monthly subscription for unlimited self-service washes" },
-  { icon: Users, title: "Refer a Friend", desc: "Both of you get 20% off. Meridian's tight-knit community is the best marketing we have." },
+  { icon: Award, title: "Points Per Dollar", desc: "Planned: earn points on every service." },
+  { icon: RefreshCw, title: "The Lounge Pass", desc: "Planned: a monthly pass for unlimited self-service washes." },
+  { icon: Users, title: "Refer a Friend", desc: "Planned: both of you get 20% off." },
 ];
 
 const LoungeRewards = () => (
@@ -14,7 +14,7 @@ const LoungeRewards = () => (
           The <span className="font-script text-amber font-normal">Lounge</span> Rewards
         </h2>
         <p className="mt-4 text-muted-foreground">
-          Turn a weekly chore into points, perks, and free cycles.
+          Planned rewards: points, perks, and free cycles once we open.
         </p>
       </div>
 
@@ -38,7 +38,7 @@ const LoungeRewards = () => (
           href="#contact"
           className="inline-flex px-8 py-3 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
-          Join Rewards, It's Free
+          Join the Waitlist
         </a>
       </div>
     </div>

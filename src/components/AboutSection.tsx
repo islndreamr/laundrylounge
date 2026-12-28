@@ -20,14 +20,14 @@ const AboutSection = () => (
             Built for Meridian. Built for Real Life.
           </h2>
           <p className="mt-6 text-muted-foreground leading-relaxed">
-            Meridian is one of the fastest-growing cities in America, and it deserves better than the laundromat options it's had. The Laundry Lounge was designed from the ground up to fit how modern families, remote workers, and busy professionals actually live. Premium machines. Designed space. Real coffee. Zero coins.
+            The Laundry Lounge is being built in Meridian for families, remote workers, and anyone who wants a nicer place to do laundry. Speed Queen machines, a designed space, real coffee, and no coins.
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed">
-            We're not just a laundromat. We're the neighborhood spot you didn't know you needed.
+            We're building a neighborhood laundromat on Fairview Ave, with real seating, coffee, and no coins.
           </p>
           <div className="mt-8 flex items-center gap-2 text-sm text-muted-foreground">
             <MapPin className="w-4 h-4 text-teal" />
-            <span>Meridian, Idaho</span>
+            <span>2263 E Fairview Ave, Meridian, ID 83642. Building now. Opening day is still ahead.</span>
           </div>
         </div>
       </div>

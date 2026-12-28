@@ -1,10 +1,10 @@
 import { Search, Droplets, Coffee, CheckCircle } from "lucide-react";
 
 const steps = [
-  { icon: Search, num: "01", title: "Check Availability", desc: "App or website. See open machines in real time before you leave home." },
+  { icon: Search, num: "01", title: "Check Availability", desc: "Once we open, the plan is to let you see open machines before you leave home." },
   { icon: Droplets, num: "02", title: "Drop In & Load Up", desc: "Tap to pay, load your machine, and go find a seat." },
   { icon: Coffee, num: "03", title: "Lounge", desc: "Coffee, Wi-Fi, work, relax, or wrangle kids. You've got 45 minutes." },
-  { icon: CheckCircle, num: "04", title: "Pick Up & Go", desc: "Grab your notification, fold at our station, and head home fresh." },
+  { icon: CheckCircle, num: "04", title: "Pick Up & Go", desc: "When we open, grab your notification, fold at our station, and head home fresh." },
 ];
 
 const HowItWorks = () => (

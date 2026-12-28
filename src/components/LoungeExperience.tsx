@@ -21,7 +21,7 @@ const items = [
     image: amenityKids,
     alt: "Kids play area inside The Laundry Lounge",
     title: "Bring the Kids. Seriously.",
-    desc: "Meridian has one of Idaho's youngest populations for a reason. Our dedicated kids zone has activity tables, seating, and enough to keep little ones busy while you actually get things done.",
+    desc: "Our kids zone has activity tables and seating, so little ones have something to do while you get the laundry done.",
     reverse: false,
   },
 ];

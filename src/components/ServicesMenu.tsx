@@ -1,9 +1,9 @@
 import { WashingMachine, Package, Truck, Building2 } from "lucide-react";
 
 const services = [
-  { icon: WashingMachine, title: "Self-Service", desc: "Wash & dry your way. Speed Queen machines, eco detergent, touchless pay.", price: "From $3.50 per cycle", comingSoon: false },
-  { icon: Package, title: "Wash & Fold Drop-Off", desc: "Leave it with us. Pick it up fresh, folded, and ready.", price: "$1.75/lb | avg order $44", comingSoon: false },
-  { icon: Truck, title: "Pickup & Delivery", desc: "We come to you, return it perfect.", price: "$2.25/lb + delivery | avg order $79", comingSoon: true },
+  { icon: WashingMachine, title: "Self-Service", desc: "Wash & dry your way. Speed Queen machines, eco detergent, touchless pay.", price: "Planned: from $3.50 per cycle", comingSoon: false },
+  { icon: Package, title: "Wash & Fold Drop-Off", desc: "Leave it with us. Pick it up fresh, folded, and ready.", price: "Planned: $1.75/lb. Average order about $44.", comingSoon: false },
+  { icon: Truck, title: "Pickup & Delivery", desc: "We come to you, return it perfect.", price: "Planned: $2.25/lb + delivery. Average order about $79.", comingSoon: true },
   { icon: Building2, title: "Commercial Accounts", desc: "Gyms, salons, Airbnbs, restaurants: let's talk recurring.", price: "Monthly contract pricing", comingSoon: true },
 ];
 
@@ -13,7 +13,7 @@ const ServicesMenu = () => (
       <div className="text-center max-w-2xl mx-auto mb-14">
         <span className="text-xs font-bold tracking-widest uppercase text-teal">Services</span>
         <h2 className="mt-3 text-3xl md:text-4xl font-heading font-bold text-primary">
-          Everything You Need. Nothing You Don't.
+          What we'll offer
         </h2>
       </div>
 
@@ -32,7 +32,7 @@ const ServicesMenu = () => (
               <p className="text-xs font-medium text-amber mt-3">{s.price}</p>
               {!s.comingSoon && (
                 <a href="#contact" className="inline-flex min-h-11 items-center text-teal text-sm font-medium mt-2 hover:underline focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary">
-                  Learn More →
+                  Join the Waitlist
                 </a>
               )}
             </div>

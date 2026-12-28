@@ -30,7 +30,7 @@ const EcoCommitment = () => (
       </div>
 
       <p className="text-center max-w-2xl mx-auto text-muted-foreground leading-relaxed">
-        Nobody in Meridian owns sustainability in the laundromat space. We do. From our machines to our detergent pods (paper packaging only) to our local eco partnerships, this isn't marketing. It's how we operate.
+        We use ENERGY STAR machines, plant-based detergent in paper packaging, and LED lighting throughout.
       </p>
     </div>
   </section>
