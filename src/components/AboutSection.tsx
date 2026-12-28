@@ -20,10 +20,10 @@ const AboutSection = () => (
             Built for Meridian. Built for Real Life.
           </h2>
           <p className="mt-6 text-muted-foreground leading-relaxed">
-            The Laundry Lounge is being built in Meridian for families, remote workers, and anyone who wants a nicer place to do laundry. Speed Queen machines, a designed space, real coffee, and no coins.
+            The Laundry Lounge is being built in Meridian for families, remote workers, and anyone who wants a nicer place to do laundry. Speed Queen machines, real seating, good coffee, and no coins.
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed">
-            We're building a neighborhood laundromat on Fairview Ave, with real seating, coffee, and no coins.
+            Right on Fairview Ave, built so laundry day actually feels good to walk into.
           </p>
           <div className="mt-8 flex items-center gap-2 text-sm text-muted-foreground">
             <MapPin className="w-4 h-4 text-teal" />
