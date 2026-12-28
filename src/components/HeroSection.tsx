@@ -35,15 +35,15 @@ const HeroSection = () => (
           </div>
 
           <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-            Meridian's first premium laundromat, The Laundry Lounge, where Speed Queen machines, free high-speed Wi-Fi, a coffee bar, comfortable seating, and conditioned soft water turn your laundry run into the best part of your day.
+            The Laundry Lounge is Meridian's first premium laundromat. Speed Queen machines, free Wi-Fi, a coffee bar, comfortable seating, and soft water, so laundry day feels easier.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
             <a
-              href="#how-it-works"
+              href="#contact"
               className="px-8 py-3 rounded-full bg-teal text-secondary-foreground font-medium hover:opacity-90 transition-opacity focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
-              Check Machine Availability
+              Join the Waitlist
             </a>
             <a
               href="#services"

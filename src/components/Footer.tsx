@@ -63,7 +63,7 @@ const Footer = () => (
               <Facebook size={20} />
             </a>
           </div>
-          <p className="text-sm text-primary-foreground/85">Meridian, Idaho</p>
+          <p className="text-sm text-primary-foreground/85">2263 E Fairview Ave, Meridian, ID 83642</p>
         </div>
       </div>
 
