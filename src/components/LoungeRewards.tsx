@@ -3,7 +3,7 @@ import { Award, RefreshCw, Users } from "lucide-react";
 const rewards = [
   { icon: Award, title: "Points Per Dollar", desc: "Planned: earn points on every service." },
   { icon: RefreshCw, title: "The Lounge Pass", desc: "Planned: a monthly pass for unlimited self-service washes." },
-  { icon: Users, title: "Refer a Friend", desc: "Planned: both of you get 20% off." },
+  { icon: Users, title: "Refer a Friend", desc: "Planned: a referral perk for both of you." },
 ];
 
 const LoungeRewards = () => (
