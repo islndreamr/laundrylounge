@@ -1,12 +1,7 @@
-import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import logo from "@/assets/laundry-lounge-logo.png";
 
 const Privacy = () => {
-  useEffect(() => {
-    document.title = "Privacy Policy | The Laundry Lounge";
-  }, []);
-
   return (
     <div className="min-h-screen bg-background text-foreground">
       <a href="#main-content" className="skip-link">
