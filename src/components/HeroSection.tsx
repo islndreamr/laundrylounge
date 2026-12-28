@@ -3,7 +3,7 @@ import heroImage from "@/assets/hero-interior.jpg";
 import LoungeChairIcon from "./LoungeChairIcon";
 
 const badges = [
-  { icon: CreditCard, text: "Touchless Pay — Card, Apple Pay & Google Pay" },
+  { icon: CreditCard, text: "Touchless Pay: Card, Apple Pay & Google Pay" },
   { icon: Zap, text: "ENERGY STAR® Certified Machines" },
   { icon: Wifi, text: "Free High-Speed Wi-Fi" },
 ];
@@ -25,13 +25,13 @@ const HeroSection = () => (
           <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="#how-it-works"
-              className="px-8 py-3 rounded-full bg-teal text-secondary-foreground font-medium hover:opacity-90 transition-opacity"
+              className="px-8 py-3 rounded-full bg-teal text-secondary-foreground font-medium hover:opacity-90 transition-opacity focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
               Check Machine Availability
             </a>
             <a
               href="#services"
-              className="px-8 py-3 rounded-full border-2 border-primary text-primary font-medium hover:bg-primary hover:text-primary-foreground transition-colors"
+              className="px-8 py-3 rounded-full border-2 border-primary text-primary font-medium hover:bg-primary hover:text-primary-foreground transition-colors focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
               See Our Services
             </a>
@@ -50,7 +50,7 @@ const HeroSection = () => (
         <div className="relative">
           <img
             src={heroImage}
-            alt="The Laundry Lounge — bright, airy premium laundromat interior with lounge seating"
+            alt="The Laundry Lounge bright, airy premium laundromat interior with lounge seating"
             className="w-full rounded-2xl shadow-warm-lg object-cover aspect-[4/3]"
             width={1344}
             height={896}

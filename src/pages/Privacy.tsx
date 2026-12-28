@@ -9,9 +9,16 @@ const Privacy = () => {
 
   return (
     <div className="min-h-screen bg-background text-foreground">
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
       <header className="border-b border-border">
         <div className="container mx-auto px-4 lg:px-8 py-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-          <Link to="/" className="inline-flex items-center" aria-label="The Laundry Lounge Home">
+          <Link
+            to="/"
+            className="inline-flex items-center focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
+            aria-label="The Laundry Lounge Home"
+          >
             <img
               src={logo}
               alt="The Laundry Lounge logo"
@@ -20,16 +27,20 @@ const Privacy = () => {
               height={112}
             />
           </Link>
-          <Link to="/" className="text-sm font-medium text-teal hover:underline">
+          <Link
+            to="/"
+            className="text-sm font-medium text-teal hover:underline focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
             ← Back to home
           </Link>
         </div>
       </header>
 
-      <main className="container mx-auto px-4 lg:px-8 py-12 md:py-16">
+      <main id="main-content" tabIndex={-1} className="container mx-auto px-4 lg:px-8 py-12 md:py-16 outline-none">
         <article className="max-w-3xl mx-auto">
           <p className="text-xs font-bold tracking-widest uppercase text-teal">The Laundry Lounge</p>
           <h1 className="mt-3 text-3xl md:text-4xl font-heading font-bold text-primary">Privacy Policy</h1>
+          <p className="mt-3 text-sm font-medium text-foreground">Effective date: December 27, 2026</p>
           <p className="mt-4 text-muted-foreground leading-relaxed">
             This policy explains how The Laundry Lounge handles the email address you share on
             laundryloungemeridian.com. The waitlist collects email only, and we never text you from it.
@@ -62,11 +73,28 @@ const Privacy = () => {
           </section>
 
           <section className="mt-10">
+            <h2 className="text-2xl font-heading font-bold text-primary">Cookies and tracking</h2>
+            <p className="mt-4 text-muted-foreground leading-relaxed">
+              laundryloungemeridian.com does not set advertising or analytics tracking cookies on
+              load. Our website host (Netlify) and contact/CRM platform (GoHighLevel) process
+              waitlist submissions and standard server request logs.
+            </p>
+          </section>
+
+          <section className="mt-10">
             <h2 className="text-2xl font-heading font-bold text-primary">Retention and your choices</h2>
             <p className="mt-4 text-muted-foreground leading-relaxed">
               We keep your email until you unsubscribe or ask us to delete it. Every email we send
               includes an unsubscribe link. You can also email us to access or delete your email
               address.
+            </p>
+          </section>
+
+          <section className="mt-10">
+            <h2 className="text-2xl font-heading font-bold text-primary">Changes to this policy</h2>
+            <p className="mt-4 text-muted-foreground leading-relaxed">
+              If we update this policy, we will post the revised version here with a new effective
+              date.
             </p>
           </section>
 
@@ -79,7 +107,10 @@ const Privacy = () => {
               <br />
               Meridian, ID 83642
               <br />
-              <a href="mailto:megan@mywealthmedia.com" className="text-teal hover:underline">
+              <a
+                href="mailto:megan@mywealthmedia.com"
+                className="text-teal hover:underline focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
+              >
                 megan@mywealthmedia.com
               </a>
             </p>

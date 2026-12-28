@@ -4,7 +4,7 @@ const services = [
   { icon: WashingMachine, title: "Self-Service", desc: "Wash & dry your way. Speed Queen machines, eco detergent, touchless pay.", price: "From $3.50 per cycle", comingSoon: false },
   { icon: Package, title: "Wash & Fold Drop-Off", desc: "Leave it with us. Pick it up fresh, folded, and ready.", price: "$1.75/lb | avg order $44", comingSoon: false },
   { icon: Truck, title: "Pickup & Delivery", desc: "We come to you, return it perfect.", price: "$2.25/lb + delivery | avg order $79", comingSoon: true },
-  { icon: Building2, title: "Commercial Accounts", desc: "Gyms, salons, Airbnbs, restaurants — let's talk recurring.", price: "Monthly contract pricing", comingSoon: true },
+  { icon: Building2, title: "Commercial Accounts", desc: "Gyms, salons, Airbnbs, restaurants: let's talk recurring.", price: "Monthly contract pricing", comingSoon: true },
 ];
 
 const ServicesMenu = () => (
@@ -23,7 +23,7 @@ const ServicesMenu = () => (
             key={s.title}
             className="relative bg-card rounded-2xl overflow-hidden shadow-warm hover:shadow-warm-lg transition-shadow border-t-4 border-teal"
           >
-            <div className={`p-6 ${s.comingSoon ? "blur-[2px] opacity-60 pointer-events-none select-none" : ""}`}>
+            <div className={`p-6 ${s.comingSoon ? "pb-16 pointer-events-none select-none" : ""}`}>
               <div className="w-12 h-12 rounded-xl bg-teal/10 flex items-center justify-center mb-4">
                 <s.icon className="w-6 h-6 text-teal" strokeWidth={1.5} />
               </div>
@@ -31,13 +31,13 @@ const ServicesMenu = () => (
               <p className="text-muted-foreground text-sm mt-2 leading-relaxed">{s.desc}</p>
               <p className="text-xs font-medium text-amber mt-3">{s.price}</p>
               {!s.comingSoon && (
-                <a href="#contact" className="inline-flex items-center text-teal text-sm font-medium mt-4 hover:underline">
+                <a href="#contact" className="inline-flex items-center text-teal text-sm font-medium mt-4 hover:underline focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary">
                   Learn More →
                 </a>
               )}
             </div>
             {s.comingSoon && (
-              <div className="absolute inset-0 flex items-center justify-center">
+              <div className="absolute inset-x-0 bottom-5 flex items-center justify-center">
                 <span className="px-5 py-2 rounded-full bg-primary text-primary-foreground text-sm font-bold tracking-wide shadow-warm-lg uppercase">
                   Coming Soon
                 </span>

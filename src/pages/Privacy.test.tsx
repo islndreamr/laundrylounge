@@ -12,6 +12,12 @@ describe("Privacy", () => {
     );
 
     expect(screen.getByRole("heading", { name: "Privacy Policy" })).toBeInTheDocument();
+    expect(screen.getByText("Effective date: December 27, 2026")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Cookies and tracking" })).toBeInTheDocument();
+    expect(
+      screen.getByText(/does not set advertising or analytics tracking cookies on load/),
+    ).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Changes to this policy" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Back to home/ })).toHaveAttribute("href", "/");
     expect(screen.getByText(/The waitlist collects email only, and we never text you from it/)).toBeInTheDocument();
     expect(screen.getByText(/We do not use your email for SMS or text messages/)).toBeInTheDocument();

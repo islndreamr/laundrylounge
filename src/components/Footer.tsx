@@ -1,6 +1,15 @@
 import { Instagram, Facebook } from "lucide-react";
 import logo from "@/assets/laundry-lounge-logo.png";
 
+const footerLinks = [
+  { label: "Services", href: "#services" },
+  { label: "Rewards", href: "#rewards" },
+  { label: "About", href: "#about" },
+  { label: "Contact", href: "#contact" },
+  { label: "Privacy", href: "/privacy" },
+  { label: "Terms", href: "/terms" },
+];
+
 const Footer = () => (
   <footer className="relative bg-primary text-primary-foreground overflow-hidden">
     <div className="relative container mx-auto px-4 lg:px-8 py-12 pb-24 lg:pb-12">
@@ -14,20 +23,20 @@ const Footer = () => (
             width={320}
             height={128}
           />
-          <p className="mt-3 text-sm text-primary-foreground/60">
+          <p className="mt-3 text-sm text-primary-foreground/85">
             Meridian's first premium laundry lounge.
           </p>
         </div>
 
         {/* Nav links */}
-        <div className="flex flex-wrap gap-x-6 gap-y-2 md:justify-center">
-          {["Services", "Rewards", "About", "Contact", "Privacy"].map((link) => (
+        <div className="flex flex-wrap gap-x-5 gap-y-2 md:flex-nowrap md:justify-center">
+          {footerLinks.map((link) => (
             <a
-              key={link}
-              href={link === "Privacy" ? "/privacy" : `#${link.toLowerCase()}`}
-              className="text-sm text-primary-foreground/60 hover:text-primary-foreground transition-colors"
+              key={link.label}
+              href={link.href}
+              className="text-sm text-primary-foreground/85 hover:text-primary-foreground transition-colors focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary-foreground"
             >
-              {link}
+              {link.label}
             </a>
           ))}
         </div>
@@ -35,18 +44,30 @@ const Footer = () => (
         {/* Social + info */}
         <div className="md:text-right">
           <div className="flex gap-4 md:justify-end mb-3">
-            <a href="#" aria-label="Instagram" className="text-primary-foreground/60 hover:text-primary-foreground">
+            <a
+              href="https://www.instagram.com/laundryloungemeridian/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="The Laundry Lounge on Instagram"
+              className="text-primary-foreground/85 hover:text-primary-foreground focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary-foreground"
+            >
               <Instagram size={20} />
             </a>
-            <a href="#" aria-label="Facebook" className="text-primary-foreground/60 hover:text-primary-foreground">
+            <a
+              href="https://www.facebook.com/profile.php?id=61593857374204"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="The Laundry Lounge on Facebook"
+              className="text-primary-foreground/85 hover:text-primary-foreground focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary-foreground"
+            >
               <Facebook size={20} />
             </a>
           </div>
-          <p className="text-sm text-primary-foreground/60">Meridian, Idaho</p>
+          <p className="text-sm text-primary-foreground/85">Meridian, Idaho</p>
         </div>
       </div>
 
-      <div className="mt-10 pt-6 border-t border-primary-foreground/10 text-center text-xs text-primary-foreground/40">
+      <div className="mt-10 pt-6 border-t border-primary-foreground/20 text-center text-xs text-primary-foreground/85">
         © 2026 The Laundry Lounge | Meridian, Idaho
       </div>
     </div>

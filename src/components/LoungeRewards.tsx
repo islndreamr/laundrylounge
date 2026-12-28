@@ -36,9 +36,9 @@ const LoungeRewards = () => (
       <div className="text-center mt-10">
         <a
           href="#contact"
-          className="inline-flex px-8 py-3 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity"
+          className="inline-flex px-8 py-3 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
-          Join Rewards — It's Free
+          Join Rewards, It's Free
         </a>
       </div>
     </div>

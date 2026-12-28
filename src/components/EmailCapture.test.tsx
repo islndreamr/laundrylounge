@@ -21,7 +21,7 @@ describe("EmailCapture", () => {
     vi.stubGlobal("fetch", vi.fn().mockResolvedValue({ ok: true }));
     renderForm();
 
-    fireEvent.change(screen.getByPlaceholderText("your@email.com"), {
+    fireEvent.change(screen.getByLabelText("Email address"), {
       target: { value: "guest@example.com" },
     });
     fireEvent.submit(screen.getByRole("button", { name: "Get Early Access" }).closest("form")!);
@@ -42,7 +42,7 @@ describe("EmailCapture", () => {
     vi.stubGlobal("fetch", vi.fn().mockResolvedValue({ ok: false }));
     renderForm();
 
-    const input = screen.getByPlaceholderText("your@email.com");
+    const input = screen.getByLabelText("Email address");
     fireEvent.change(input, { target: { value: "guest@example.com" } });
     fireEvent.submit(screen.getByRole("button", { name: "Get Early Access" }).closest("form")!);
 
@@ -66,7 +66,7 @@ describe("EmailCapture", () => {
     );
     renderForm();
 
-    fireEvent.change(screen.getByPlaceholderText("your@email.com"), {
+    fireEvent.change(screen.getByLabelText("Email address"), {
       target: { value: "guest@example.com" },
     });
     fireEvent.submit(screen.getByRole("button", { name: "Get Early Access" }).closest("form")!);
@@ -87,5 +87,12 @@ describe("EmailCapture", () => {
     expect(
       screen.getByText(/We'll only use your email for Laundry Lounge updates/),
     ).toBeInTheDocument();
+  });
+
+  it("exposes a visible email label tied to the waitlist input", () => {
+    renderForm();
+    const input = screen.getByLabelText("Email address");
+    expect(input).toHaveAttribute("id", "waitlist-email");
+    expect(input).toHaveAttribute("type", "email");
   });
 });

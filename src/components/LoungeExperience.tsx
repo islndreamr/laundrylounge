@@ -14,7 +14,7 @@ const items = [
     image: amenityCoffee,
     alt: "Coffee bar inside The Laundry Lounge",
     title: "Self-Serve Coffee Bar",
-    desc: "Help yourself to fresh coffee from our self-serve bar, featuring beans from a local Meridian roaster. Hot or iced, ready when you are — no waiting, no barista line.",
+    desc: "Help yourself to fresh coffee from our self-serve bar, featuring beans from a local Meridian roaster. Hot or iced, ready when you are. No waiting, no barista line.",
     reverse: true,
   },
   {

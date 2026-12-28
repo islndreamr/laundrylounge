@@ -16,21 +16,21 @@
     --primary: 226 40% 30%;
     --primary-foreground: 40 33% 97%;
 
-    --secondary: 174 33% 51%;
+    --secondary: 180 76% 25%;
     --secondary-foreground: 0 0% 100%;
 
     --muted: 40 5% 93%;
-    --muted-foreground: 226 20% 50%;
+    --muted-foreground: 218 22% 32%;
 
-    --accent: 36 78% 55%;
-    --accent-foreground: 226 40% 15%;
+    --accent: 39 100% 27%;
+    --accent-foreground: 40 33% 97%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
     --border: 40 5% 90%;
     --input: 40 5% 90%;
-    --ring: 174 33% 51%;
+    --ring: 226 40% 30%;
 
     --radius: 0.75rem;
 
@@ -43,10 +43,10 @@
     --sidebar-border: 220 13% 91%;
     --sidebar-ring: 217.2 91.2% 59.8%;
 
-    /* Custom brand tokens */
+    /* Custom brand tokens. Teal and amber are darkened for WCAG 2.1 AA text contrast. */
     --navy: 226 40% 30%;
-    --teal: 174 33% 51%;
-    --amber: 36 78% 55%;
+    --teal: 180 76% 25%;
+    --amber: 39 100% 27%;
     --warm-white: 40 33% 97%;
     --light-gray: 40 5% 93%;
     --teal-light: 174 33% 95%;
@@ -69,12 +69,42 @@
   section[id] {
     scroll-margin-top: 5rem;
   }
+
+  :focus-visible {
+    outline: 3px solid hsl(var(--primary));
+    outline-offset: 3px;
+  }
+
+  .bg-teal :focus-visible,
+  .bg-primary :focus-visible,
+  footer :focus-visible {
+    outline-color: hsl(var(--primary-foreground));
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100%;
+  z-index: 100;
+  border-radius: 9999px;
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 1rem;
+  outline: 3px solid hsl(var(--primary-foreground));
+  outline-offset: 3px;
 }
 
 /* Subtle linen texture overlay */
