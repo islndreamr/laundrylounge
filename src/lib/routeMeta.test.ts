@@ -2,6 +2,9 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it, beforeEach } from "vitest";
 import {
+  GALLERY_DESCRIPTION,
+  GALLERY_TITLE,
+  HOME_DESCRIPTION,
   HOME_TITLE,
   PRIVACY_TITLE,
   TERMS_TITLE,
@@ -17,8 +20,11 @@ function seedHead() {
     <title>${HOME_TITLE}</title>
     <link rel="canonical" href="https://laundryloungemeridian.com/" />
     <meta property="og:url" content="https://laundryloungemeridian.com/" />
+    <meta name="description" content="${HOME_DESCRIPTION}" />
     <meta property="og:title" content="${HOME_TITLE}" />
+    <meta property="og:description" content="${HOME_DESCRIPTION}" />
     <meta name="twitter:title" content="${HOME_TITLE}" />
+    <meta name="twitter:description" content="${HOME_DESCRIPTION}" />
   `;
 }
 
@@ -27,21 +33,30 @@ describe("route metadata", () => {
     seedHead();
   });
 
-  it("returns the homepage, privacy, and terms canonical values", () => {
+  it("returns the homepage, privacy, terms, and gallery canonical values", () => {
     expect(getRouteMeta("/")).toEqual({
       title: HOME_TITLE,
+      description: HOME_DESCRIPTION,
       canonical: "https://laundryloungemeridian.com/",
       ogUrl: "https://laundryloungemeridian.com/",
     });
     expect(getRouteMeta("/privacy")).toEqual({
       title: PRIVACY_TITLE,
+      description: HOME_DESCRIPTION,
       canonical: "https://laundryloungemeridian.com/privacy",
       ogUrl: "https://laundryloungemeridian.com/privacy",
     });
     expect(getRouteMeta("/terms/")).toEqual({
       title: TERMS_TITLE,
+      description: HOME_DESCRIPTION,
       canonical: "https://laundryloungemeridian.com/terms",
       ogUrl: "https://laundryloungemeridian.com/terms",
+    });
+    expect(getRouteMeta("/gallery")).toEqual({
+      title: GALLERY_TITLE,
+      description: GALLERY_DESCRIPTION,
+      canonical: "https://laundryloungemeridian.com/gallery",
+      ogUrl: "https://laundryloungemeridian.com/gallery",
     });
   });
 
@@ -59,6 +74,31 @@ describe("route metadata", () => {
     expect(document.querySelector('meta[property="og:title"]')).toHaveAttribute("content", PRIVACY_TITLE);
     expect(document.querySelector('meta[name="twitter:title"]')).toHaveAttribute("content", PRIVACY_TITLE);
 
+    applyRouteMeta("/gallery");
+    expect(document.title).toBe(GALLERY_TITLE);
+    expect(document.querySelector('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      "https://laundryloungemeridian.com/gallery",
+    );
+    expect(document.querySelector('meta[property="og:url"]')).toHaveAttribute(
+      "content",
+      "https://laundryloungemeridian.com/gallery",
+    );
+    expect(document.querySelector('meta[property="og:title"]')).toHaveAttribute("content", GALLERY_TITLE);
+    expect(document.querySelector('meta[name="twitter:title"]')).toHaveAttribute("content", GALLERY_TITLE);
+    expect(document.querySelector('meta[name="description"]')).toHaveAttribute(
+      "content",
+      GALLERY_DESCRIPTION,
+    );
+    expect(document.querySelector('meta[property="og:description"]')).toHaveAttribute(
+      "content",
+      GALLERY_DESCRIPTION,
+    );
+    expect(document.querySelector('meta[name="twitter:description"]')).toHaveAttribute(
+      "content",
+      GALLERY_DESCRIPTION,
+    );
+
     applyRouteMeta("/");
     expect(document.title).toBe(HOME_TITLE);
     expect(document.querySelector('link[rel="canonical"]')).toHaveAttribute(
@@ -68,6 +108,10 @@ describe("route metadata", () => {
     expect(document.querySelector('meta[property="og:url"]')).toHaveAttribute(
       "content",
       "https://laundryloungemeridian.com/",
+    );
+    expect(document.querySelector('meta[name="description"]')).toHaveAttribute(
+      "content",
+      HOME_DESCRIPTION,
     );
   });
 
@@ -87,6 +131,15 @@ describe("route metadata", () => {
     expect(termsHtml).toContain('href="https://laundryloungemeridian.com/terms"');
     expect(termsHtml).toContain('content="https://laundryloungemeridian.com/terms"');
     expect(termsHtml).not.toContain("application/ld+json");
+
+    const galleryHtml = applyStaticRouteMeta(homepageHtml, "/gallery");
+    expect(galleryHtml).toContain(`<title>${GALLERY_TITLE}</title>`);
+    expect(galleryHtml).toContain('href="https://laundryloungemeridian.com/gallery"');
+    expect(galleryHtml).toContain('content="https://laundryloungemeridian.com/gallery"');
+    expect(galleryHtml).toContain(`content="${GALLERY_TITLE}"`);
+    expect(galleryHtml).toContain(`content="${GALLERY_DESCRIPTION}"`);
+    expect(galleryHtml).not.toContain("application/ld+json");
+    expect(galleryHtml).not.toContain("LocalBusiness");
   });
 });
 
@@ -139,6 +192,7 @@ describe("homepage SEO sources", () => {
     expect(sitemap).toContain("<loc>https://laundryloungemeridian.com/</loc>");
     expect(sitemap).toContain("<loc>https://laundryloungemeridian.com/privacy</loc>");
     expect(sitemap).toContain("<loc>https://laundryloungemeridian.com/terms</loc>");
+    expect(sitemap).toContain("<loc>https://laundryloungemeridian.com/gallery</loc>");
     expect(robots).toContain("User-agent: Googlebot");
     expect(robots).toContain("User-agent: facebookexternalhit");
     expect(robots).toContain("Sitemap: https://laundryloungemeridian.com/sitemap.xml");

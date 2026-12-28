@@ -105,6 +105,12 @@ const FollowTheBuildSection = () => (
           >
             Follow live updates on @laundryloungemeridian
           </a>
+          <a
+            href="/gallery"
+            className="mt-4 inline-flex min-h-11 items-center justify-center self-start rounded-full border-2 border-primary px-6 py-2.5 text-sm font-medium text-primary hover:bg-primary hover:text-primary-foreground transition-colors focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
+            See all build photos
+          </a>
         </div>
       </div>
 

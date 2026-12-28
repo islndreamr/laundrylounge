@@ -14,7 +14,7 @@ function prerenderLegalRoutes(): Plugin {
       const indexPath = path.join(distDir, "index.html");
       const indexHtml = fs.readFileSync(indexPath, "utf8");
 
-      for (const route of ["/privacy", "/terms"] as const) {
+      for (const route of ["/privacy", "/terms", "/gallery"] as const) {
         const routeName = route.slice(1);
         const routeHtml = applyStaticRouteMeta(indexHtml, route);
         const routeDir = path.join(distDir, routeName);
